@@ -5,7 +5,7 @@
 
 
 Name:		yt-dlp
-Version:	2026.11.23
+Version:	2026.12.6
 Release:	1
 Summary:	A tool for downloading from video sites for offline watching
 License:	Unlicense
@@ -46,7 +46,7 @@ Recommends:	wget
 # It can work with quickjs or quickjs-ng or deno or bun or nodejs.
 # Recommended is deno but it is havy and writen in rust. Hard to package it.
 # Pick for now quickjs.
-Requires:	yt-dlp-ejs
+Requires:	yt-dlp-ejs >= 0.9.0
 Recommends:	quickjs
 
 Provides:	python-yt-dlp = %{version}-%{release}
