@@ -5,7 +5,7 @@
 
 
 Name:		yt-dlp
-Version:	2026.12.6
+Version:	2026.12.12
 Release:	1
 Summary:	A tool for downloading from video sites for offline watching
 License:	Unlicense
